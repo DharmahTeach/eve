@@ -7,6 +7,12 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://evemed.fitness-ai.ru/cookies.html</loc>
+    <lastmod>2026-10-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://evemed.fitness-ai.ru/privacy.html</loc>
     <lastmod>2026-09-13</lastmod>
     <changefreq>yearly</changefreq>
