@@ -187,6 +187,8 @@ a:hover {
   align-items: center;
   gap: 0.75rem;
   text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .brand-icon {
@@ -214,7 +216,7 @@ a:hover {
 
 .nav {
   display: none;
-  gap: 2rem;
+  gap: 1.4rem;
   align-items: center;
 }
 
@@ -224,9 +226,16 @@ a:hover {
   font-weight: 600;
   position: relative;
   padding: 0.3rem 0;
+  white-space: nowrap;
 }
 
-.nav a::after {
+.nav a.btn-primary {
+  color: #ffffff;
+  padding: 0.65rem 1.25rem;
+  flex-shrink: 0;
+}
+
+.nav a:not(.btn)::after {
   content: "";
   position: absolute;
   bottom: 0;
@@ -238,11 +247,11 @@ a:hover {
   transition: width 0.25s var(--ease);
 }
 
-.nav a:hover {
+.nav a:not(.btn):hover {
   color: var(--ink);
 }
 
-.nav a:hover::after {
+.nav a:not(.btn):hover::after {
   width: 100%;
 }
 
